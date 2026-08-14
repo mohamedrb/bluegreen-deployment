@@ -27,7 +27,7 @@ pipeline {
 
                 git branch: 'main',
                     credentialsId: 'github-creds',
-                    url: 'https://github.com/saiyedin786/bluegreen-deployment.git'
+                    url: 'https://github.com/mohamedrb/bluegreen-deployment.git'
             }
         }
 
